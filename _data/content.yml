@@ -1,0 +1,174 @@
+# ALL THE WORDS ON THE WEBSITE LIVE IN THIS FILE.
+# Change text between the quotation marks, commit, and every page updates in a minute or two.
+#
+# Rules:
+#  - Keep the quotation marks. To use one inside a text, write \" instead.
+#  - Keep the spaces at the start of each line.
+#  - To add a project or job, copy a whole block (from its "- " line down) and edit it.
+#  - To hide something optional, leave it as "" or [].
+
+name: { first: "Minh", last: "Nguyen" }
+linkedin: "https://www.linkedin.com/in/minh-nguyen-engineering"
+email: ""            # Leave empty to hide. When filled in, it appears on the Contact page.
+photo: "portrait.jpg"
+resume_pdf: "Minh-Nguyen-Resume.pdf"
+year: "2026"
+
+# Left column, on every page. "wide" rows take the full width.
+facts:
+  - { label: "School", text: "Rose-Hulman Institute of Technology", wide: true }
+  - { label: "Degree", text: "B.S. Mechanical Engineering" }
+  - { label: "Graduates", text: "May 2028" }
+  - { label: "Building expertise in", text: "CAD design, manufacturing and fabrication", wide: true }
+
+# PROJECTS, in the order they appear.
+#  short:  one sentence, shown on the Overview
+#  specs:  rows of facts. "highlight: true" adds the marker stroke.
+#  photo:  a file in this folder. "" shows your sketch and the photo_note instead.
+#  focus:  which part of the photo stays visible when cropped (left/right %, up/down %)
+projects:
+  - id: "conveyor"
+    title: "Conveyor Assembly Line"
+    photo: "conveyor.jpg"
+    photo_alt: "Team presenting the redesigned conveyor rollers"
+    focus: "50% 50%"
+    short: "Redesigned a Toyota plant's conveyor assembly line in 48 hours."
+    specs:
+      - { label: "Result", text: "1st place", highlight: true }
+      - { label: "Projected", text: "+50% production rate, $18K/yr labor savings" }
+      - { label: "My part", text: "Designer and fabricator" }
+      - { label: "Where", text: "Bastian Solutions Engineerathon, April 2026" }
+    details:
+      - "Used root-cause and workflow analysis to find the bottlenecks: part orientation, frame design and manual handling."
+      - "Redesigned the line with 3D-printed components."
+
+  - id: "syringe-gun"
+    title: "Medical Syringe Gun"
+    photo: ""
+    photo_note: "Client work, kept private"
+    short: "A medical device designed for high-volume production and simple assembly."
+    specs:
+      - { label: "My part", text: "Manufacturing & Prototyping Intern, with three colleagues" }
+      - { label: "Where", text: "Rose-Hulman Ventures, 2025 to 2026" }
+    details:
+      - "Designed the product with production and assembly in mind from the start."
+      - "Worked with three colleagues through client meetings, prototype validation, testing and documentation."
+      - "This was client work, so the design details, drawings and figures stay private."
+
+  - id: "battery-pack"
+    title: "EV Battery Pack"
+    photo: "battery-pack.jpg"
+    photo_alt: "Team behind the opened EV battery pack"
+    focus: "100% 50%"
+    short: "A student-designed battery pack for a 2024 Ram ProMaster EV."
+    specs:
+      - { label: "Result", text: "3rd of 11 universities", highlight: true }
+      - { label: "My part", text: "Pack design; 50-page build book in a team of 10" }
+      - { label: "Where", text: "Battery Workforce Challenge, Sep 2025 to May 2026" }
+    details:
+      - "Worked in a team of 10 to create a 50-page engineering drawing build book in SOLIDWORKS for professional manufacturers."
+      - "Compiled the safety requirements guideline for high-voltage work, which 60 members followed."
+
+earlier_builds:
+  - title: "Collapsible Xylophone"
+    text: "An 11-note xylophone that comes apart into three pieces. Built from recycled steel plates, pine wood and elastic cords."
+    role: "Main developer, with 3 teammates"
+  - title: "Landing Gear's Link"
+    text: "A 3D-printed link that lifts 42 lb, designed in SOLIDWORKS and checked with stress analysis."
+    role: "Main developer and secretary, team of 3"
+  - title: "Formula 1 Car Model"
+    text: "A 1:64 SOLIDWORKS model of the Shift Formula car from Kamen Rider Drive."
+    role: "Main developer"
+
+# Short lists on the Overview
+overview_jobs:
+  - { title: "Manufacturing & Prototyping Intern", place: "Rose-Hulman Ventures", dates: "Oct 2025 – Aug 2026" }
+  - { title: "Grader & Teaching Assistant", place: "Mechanical Engineering Department", dates: "Sep 2025 – Nov 2026" }
+  - { title: "English as a Second Language Peer Tutor", place: "Rose-Hulman", dates: "Apr 2025 – Present" }
+overview_skills:
+  - { label: "CAD & analysis", text: "SOLIDWORKS, Siemens NX, GD&T, ANSYS, MATLAB/Simulink, R" }
+  - { label: "Manufacturing", text: "CNC, water-jet, 3D printing, mill and lathe, DFM" }
+  - { label: "Certified", text: "SOLIDWORKS Associate (CSWA), Lean Six Sigma Yellow Belt" }
+
+# RESUME PAGE
+resume:
+  - section: "Education"
+    items:
+      - dates: "Aug 2024 – May 2028"
+        title: "Rose-Hulman Institute of Technology"
+        role: "BS, Mechanical Engineering"
+        points: ["Dean’s List, 3 quarters"]
+  - section: "Work experience"
+    items:
+      - dates: "Oct 2025 – Aug 2026"
+        title: "Rose-Hulman Ventures"
+        role: "Manufacturing & Prototyping Intern"
+        points:
+          - "Designed a medical syringe gun for high-volume production with simplified assembly"
+          - "Reduced production cost across client products by using scrap materials and applying Lean Manufacturing and Six Sigma methodologies"
+          - "Fabricated parts using waterjet cutters, CNC machining and manual machining tools, matching the specifications in engineering drawings"
+          - "Collaborated with 3 colleagues on industry research, weekly client meetings, prototype validation, testing and documentation"
+      - dates: "Sep 2025 – Nov 2026"
+        title: "Rose-Hulman Mechanical Engineering Department"
+        role: "Grader & Teaching Assistant"
+        points:
+          - "Evaluated up to 250 assignments every week in the SOLIDWORKS and Statics classes"
+          - "Supervised and assisted 30 students with CAD problems during class"
+          - "Gave feedback to help students improve clarity, precision and adherence to engineering standards in SOLIDWORKS drawings"
+      - dates: "Apr 2025 – Present"
+        title: "Rose-Hulman Institute of Technology"
+        role: "English as a Second Language Peer Tutor"
+        points:
+          - "Guide international students in refining and editing their ESL assignments"
+  - section: "Projects and competitions"
+    items:
+      - dates: "Apr 2026"
+        title: "Bastian Solutions Engineerathon"
+        role: "Designer & Fabricator"
+        points:
+          - "Ranked 1st among all teams by redesigning a Toyota plant's conveyor assembly line with 3D-printed components within 48 hours; projected a 50% increase in production rate and $18K/yr in labor savings"
+          - "Used root-cause and workflow analysis to pinpoint systemic and structural bottlenecks (part orientation, frame design and manual handling)"
+      - dates: "Sep 2025 – May 2026"
+        title: "Battery Workforce Challenge Team"
+        role: "Pack Design Team Member"
+        points:
+          - "Placed 3rd of 11 universities developing the battery pack for a 2024 Ram ProMaster EV (Stellantis)"
+          - "Worked with a team of 10 to create a 50-page engineering drawing build book in SOLIDWORKS"
+          - "Compiled a complete Safety Requirements guideline for high-voltage systems, ensuring 60 members complied with mandatory training standards and safety procedures"
+      - dates: "Sep 2026 – Nov 2026"
+        title: "EcoCAR Challenge"
+        role: "Vehicle, Hardware & Integration Team Member"
+        points: []
+resume_skills:
+  - { label: "CAD & analysis", text: "SOLIDWORKS, Siemens NX, GD&T, ANSYS, MATLAB/Simulink, R" }
+  - { label: "Manufacturing", text: "CNC operation, water-jet cutting, 3D printing, mill and lathe, DFM, manual shop tools" }
+  - { label: "Process improvement", text: "Lean/Six Sigma methodologies (root-cause analysis, 7 Wastes)" }
+  - { label: "Certifications", text: "Certified SOLIDWORKS Associate (CSWA), Lean Six Sigma Yellow Belt" }
+  - { label: "Coursework", text: "Design for Manufacturing, System Dynamics, Mechatronics Engineering, Finite Element Analysis (in progress), Engineering Statistics (in progress)" }
+
+# ABOUT PAGE
+# "text" is empty for now, so only the timeline shows. To write your own, replace [] with
+# one line per paragraph, for example:
+#   text:
+#     - "First paragraph."
+#     - "Second paragraph."
+# Your previous About text, in case you want it back:
+#     - "I’m Minh, a mechanical engineering junior at Rose-Hulman Institute of Technology. I went to high school in Hanoi and started college in Indiana in 2024."
+#     - "Most of my work sits between design and manufacturing. At Rose-Hulman Ventures I designed products in CAD, then went to the shop to cut, machine and test them."
+#     - "I also teach. I’ve graded and assisted in SOLIDWORKS and Statics classes, and I tutor international students in English writing."
+about:
+  text: []
+  timeline_title: "How I got here"
+  timeline:
+    - { date: "2021 – 2024", text: "Nguyen Tat Thanh High School, Hanoi" }
+    - { date: "Aug 2024", text: "Started mechanical engineering at Rose-Hulman" }
+    - { date: "Apr 2025", text: "Began tutoring English as a second language" }
+    - { date: "Oct 2025", text: "Joined Rose-Hulman Ventures as an intern" }
+    - { date: "Apr 2026", text: "1st place, Bastian Solutions Engineerathon" }
+    - { date: "May 2026", text: "3rd of 11 universities, Battery Workforce Challenge" }
+    - { date: "Sep 2026", text: "Joined the EcoCAR vehicle, hardware and integration team" }
+
+# CONTACT PAGE
+contact:
+  title: "Say hello"
+  text: "Have a part, a process or a problem to talk about? Send me a message."

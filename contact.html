@@ -1,7 +1,9 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact | Minh Nguyen</title><meta name="description" content="How to reach Minh Nguyen."><meta property="og:title" content="Contact | Minh Nguyen"><meta property="og:description" content="How to reach Minh Nguyen."><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%225%22%20fill%3D%22%232b3a30%22%2F%3E%3Cpath%20d%3D%22M8%2024V8l8%2010%208-10v16%22%20fill%3D%22none%22%20stroke%3D%22%23f0efe9%22%20stroke-width%3D%223.4%22%2F%3E%3C%2Fsvg%3E">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400&display=swap"><link rel="stylesheet" href="style.css"></head>
-<body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="in"><a class="me" href="index.html"><b>Minh Nguyen</b></a><nav aria-label="Main"><a href="index.html">Overview</a><a href="projects.html">Projects</a><a href="resume.html">Resume</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact</a></nav></div></header><main id="main" class="in">
-<section class="first"><header class="sec"><p class="lab">Contact</p><h1>Say hello</h1><p>Have a part, a process or a problem to talk about? Send me a message.</p></header>
-<p class="row"><a class="btn" href="https://www.linkedin.com/in/minh-nguyen-engineering">Message me on LinkedIn</a><a class="btn alt" href="resume.html">Read my resume</a></p>
-<dl class="rows"><div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/minh-nguyen-engineering">linkedin.com/in/minh-nguyen-engineering</a></dd></div></dl></section></main><footer><div class="in"><span>© 2026 Minh Nguyen</span><a href="https://www.linkedin.com/in/minh-nguyen-engineering">LinkedIn</a></div></footer></body></html>
+---
+layout: default
+key: contact
+title: Contact
+description: "How to reach Minh Nguyen."
+next1: ["All projects", "projects.html"]
+next2: ["Resume", "resume.html"]
+---
+{% assign c = site.data.content %}<div class="hello"><div><h2>{{ c.contact.title | escape }}</h2><p>{{ c.contact.text | escape }}</p><div class="go"><a class="btn" href="{{ c.linkedin }}">Message me on LinkedIn</a>{% if c.email and c.email != "" %}<a href="mailto:{{ c.email }}">{{ c.email }}</a>{% endif %}</div></div><span class="d" style="--m:url(doodles/guy.png)" aria-hidden="true"></span></div>

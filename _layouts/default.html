@@ -1,0 +1,15 @@
+{% assign c = site.data.content %}{% assign full = c.name.first | append: " " | append: c.name.last %}{% if page.home %}{% assign t = full %}{% else %}{% assign t = page.title | append: " | " | append: full %}{% endif %}<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{ t | escape }}</title>
+<meta name="description" content="{{ page.description | escape }}"><meta property="og:title" content="{{ t | escape }}"><meta property="og:description" content="{{ page.description | escape }}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%225%22%20fill%3D%22%231b263b%22%2F%3E%3Cpath%20d%3D%22M8%2024V8l8%2010%208-10v16%22%20fill%3D%22none%22%20stroke%3D%22%23f0efe9%22%20stroke-width%3D%223.4%22%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"><link rel="stylesheet" href="style.css?v={{ site.time | date: '%s' }}"></head>
+<body{% unless page.home %} class="sub"{% endunless %}><a class="skip" href="#main">Skip to content</a>
+<div class="sheet">
+<header class="side"><div class="block">{% if page.home %}<h1 class="name">{% else %}<p class="name">{% endif %}<a href="index.html"><span>{{ c.name.first }}</span> <span>{{ c.name.last }}</span></a>{% if page.home %}</h1>{% else %}</p>{% endif %}
+<figure class="face"><img src="{{ c.photo }}" width="500" height="620" alt="Portrait of {{ full }}"><span class="me" aria-hidden="true"><span class="d word" style="--m:url(doodles/me.png)" ></span><span class="d arrow" style="--m:url(doodles/arrow.png)" ></span></span></figure>
+<dl>{% for f in c.facts %}<div{% if f.wide %} class="w"{% endif %}><dt>{{ f.label | escape }}</dt><dd>{{ f.text | escape }}</dd></div>{% endfor %}</dl>
+<div class="go"><a class="btn" href="contact.html">Contact</a><a href="{{ c.linkedin }}">LinkedIn</a></div></div></header>
+<main id="main" tabindex="-1"><div class="bar">{% if page.home %}<h2 class="ttl">Selected projects</h2>{% else %}<h1 class="ttl">{{ page.title }}</h1>{% endif %}<nav aria-label="Main">{% assign links = "Overview:index,Projects:projects,Resume:resume,About:about,Contact:contact" | split: "," %}{% for l in links %}{% assign p = l | split: ":" %}<a href="{{ p[1] }}.html"{% if page.key == p[1] %} aria-current="page"{% endif %}>{{ p[0] }}</a>{% endfor %}</nav></div>
+{{ content }}
+<footer class="foot"><div><p class="k">Approved by</p><span class="d" style="--m:url(doodles/signoff.png)" role="img" aria-label="Handwritten note: Human sign-off"></span></div><div><p class="k">Sheet</p><p>{% if page.home %}Overview{% else %}{{ page.title }}{% endif %}, {{ c.year }}</p></div><div><p class="k">Keep reading</p><div class="go"><a class="btn" href="{{ page.next1[1] }}">{{ page.next1[0] }}</a><a href="{{ page.next2[1] }}">{{ page.next2[0] }}</a></div></div></footer>
+</main></div></body></html>

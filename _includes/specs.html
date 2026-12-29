@@ -1,0 +1,1 @@
+<dl>{% for s in include.p.specs %}<div><dt>{{ s.label | escape }}</dt><dd>{% if s.highlight %}<span class="win">{{ s.text | escape }}</span>{% else %}{{ s.text | escape }}{% endif %}</dd></div>{% endfor %}</dl>
