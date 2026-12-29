@@ -7,7 +7,7 @@ home: true
 next1: ["All projects", "projects.html"]
 next2: ["Resume", "resume.html"]
 ---
-{% assign c = site.data.content %}{% for p in c.projects %}<article class="proj">{% include photo.html p=p %}<div class="t"><h3><a href="projects.html#{{ p.id }}">{{ p.title | escape }}</a></h3><p>{{ p.short | escape }}</p></div>
+{% assign c = site.data.content %}{% for p in c.projects %}{% if p.overview != false %}<article class="proj">{% include photo.html p=p %}<div class="t"><h3><a href="projects.html#{{ p.id }}">{{ p.title | escape }}</a></h3><p>{{ p.short | escape }}</p></div>
 {% include specs.html p=p %}</article>
-{% endfor %}<div class="two"><section><span class="d" style="--m:url(doodles/tee.png)" aria-hidden="true"></span><h2>Experience</h2><ul>{% for j in c.overview_jobs %}<li><b>{{ j.title | escape }}</b><span>{{ j.place | escape }} <time>{{ j.dates }}</time></span></li>{% endfor %}</ul></section>
+{% endif %}{% endfor %}<div class="two"><section><span class="d" style="--m:url(doodles/tee.png)" aria-hidden="true"></span><h2>Experience</h2><ul>{% for j in c.overview_jobs %}<li><b>{{ j.title | escape }}</b><span>{{ j.place | escape }} <time>{{ j.dates }}</time></span></li>{% endfor %}</ul></section>
 <section><span class="d" style="--m:url(doodles/laptop.png)" aria-hidden="true"></span><h2>Skills</h2><dl>{% for s in c.overview_skills %}<div><dt>{{ s.label | escape }}</dt><dd>{{ s.text | escape }}</dd></div>{% endfor %}</dl></section></div>

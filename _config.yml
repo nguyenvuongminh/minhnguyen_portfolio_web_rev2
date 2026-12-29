@@ -1,3 +1,3 @@
 # Settings for GitHub Pages. You normally don't need to touch this file.
 title: Minh Nguyen
-exclude: [README.md]
+exclude: [README.md, CLAUDE.md]

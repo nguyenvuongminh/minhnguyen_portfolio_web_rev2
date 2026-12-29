@@ -22,12 +22,14 @@ facts:
   - { label: "Building expertise in", text: "CAD design, manufacturing and fabrication", wide: true }
 
 # PROJECTS, in the order they appear.
+#  overview: true shows it on the homepage too. false keeps it on the Projects page only.
 #  short:  one sentence, shown on the Overview
 #  specs:  rows of facts. "highlight: true" adds the marker stroke.
 #  photo:  a file in this folder. "" shows your sketch and the photo_note instead.
 #  focus:  which part of the photo stays visible when cropped (left/right %, up/down %)
 projects:
   - id: "conveyor"
+    overview: true
     title: "Conveyor Assembly Line"
     photo: "conveyor.jpg"
     photo_alt: "Team presenting the redesigned conveyor rollers"
@@ -43,6 +45,7 @@ projects:
       - "Redesigned the line with 3D-printed components."
 
   - id: "syringe-gun"
+    overview: true
     title: "Medical Syringe Gun"
     photo: ""
     photo_note: "Client work, kept private"
@@ -56,6 +59,7 @@ projects:
       - "This was client work, so the design details, drawings and figures stay private."
 
   - id: "battery-pack"
+    overview: true
     title: "EV Battery Pack"
     photo: "battery-pack.jpg"
     photo_alt: "Team behind the opened EV battery pack"
